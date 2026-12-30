@@ -1,0 +1,8 @@
+/* CSS for TopNavFooter component */
+.navStyle {
+    background-color: var(--ra-theme-850); /* Applies a theme-specific background color */
+    color: var(--ra-theme-200);
+}
+img {
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+}
