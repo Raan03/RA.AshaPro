@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="docker-compose.dcproj">
+    <Build />
+  </Project>
+  <Project Path="RA.AshaPro/RA.AshaPro/RA.AshaPro.Client/RA.AshaPro.Client.csproj" />
+  <Project Path="RA.AshaPro/RA.AshaPro/RA.AshaPro/RA.AshaPro.csproj" />
+</Solution>
